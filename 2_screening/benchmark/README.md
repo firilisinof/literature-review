@@ -122,9 +122,7 @@ probabilities and token usage when provided.
 
 ## Server setup
 
-Use the [server setup notes](/Users/lucas/Pessoal/ai-wiki/memory/literature-review/hpc-server-setup.md)
-for access rules, installed environments, and fixed revisions. Run within the
-approved schedule. The user environments, pinned Kev source, cached model
+Run within the approved schedule. The user environments, pinned Kev source, cached model
 weights, and `model-downloads.json` live under `~/hpc-screening-benchmark`.
 No system package changes or weight downloads are performed by the runner.
 
@@ -296,5 +294,3 @@ The later cohort already passed historical unanimous inclusion before humans scr
 Request formats follow the [TypeSafe API](https://docs.typesafe.ai/api),
 [OpenAI Decisions guide](https://developers.openai.com/api/docs/guides/decisions),
 and [Qwen model card](https://huggingface.co/Qwen/Qwen3-8B).
-Dataset provenance, recovered abstracts, and approved exclusions are in the
-[dataset notes](/Users/lucas/Pessoal/ai-wiki/memory/literature-review/benchmark-dataset-provenance.md).
